@@ -14,6 +14,7 @@ void setup()
 void loop()
 {
   for (int i=1;i<=10;i++){
+    Serial.println(i);
 	digitalWrite(ledGreen,1);
     digitalWrite(ledYellow,0);
     digitalWrite(ledRed,0);
@@ -28,6 +29,7 @@ void loop()
     delay(1000);
   }
   for (int i=1;i<=5;i++){
+    Serial.println(i);
    	digitalWrite(ledGreen,0);
     digitalWrite(ledYellow,0);
     digitalWrite(ledRed,1);
