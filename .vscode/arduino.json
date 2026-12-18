@@ -1,5 +1,5 @@
 {
     "board": "arduino:avr:uno",
     "port": "COM4",
-    "sketch": "CW3-6706022510191\\CW3-6706022510191.ino"
+    "sketch": "CW5-6706022510191\\CW5-6706022510191.ino"
 }
