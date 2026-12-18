@@ -68,13 +68,13 @@ void readSensor() {
   Serial.print(F(" % | LED : "));
 
   // แสดงสถานะไฟ
-  if (!warnTemp && !warnHum) {
+  if (!warnTemp && !warnHum) { //เงื่อนไขปกติ
     Serial.println(F("GREEN (Normal)"));
-  } else if (warnTemp && warnHum) {
+  } else if (warnTemp && warnHum) { // อุณหภูมิและความชื้นผิดปกติ
     Serial.println(F("RED + YELLOW blinking (Temp & Humidity out of range)"));
-  } else if (warnTemp) {
+  } else if (warnTemp) { // อุณหภูมิผิดปกติ
     Serial.println(F("RED blinking (Temp out of range)"));
-  } else {
+  } else { // ความชื้นผิดปกติ
     Serial.println(F("YELLOW blinking (Humidity out of range)"));
   }
 }
